@@ -1,0 +1,15 @@
+node_modules/
+
+# Benchmark checkout, Python environment and run output
+android-world/android_world/
+android-world/.venv/
+results/
+trace/
+trace.jsonl
+*.log
+__pycache__/
+
+# Secrets and system files
+.env
+.env.*
+.DS_Store

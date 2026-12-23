@@ -1,0 +1,7 @@
+/android_world/
+/.venv/
+/results/
+/*.log
+__pycache__/
+/.emulator-port
+/.lock
